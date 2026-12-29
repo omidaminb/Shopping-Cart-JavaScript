@@ -2,6 +2,8 @@
 
 A small, browser-based shopping cart project built as a front-end practice exercise. The page displays a catalog of laptop products and lets users manage a cart in a Persian, right-to-left interface.
 
+Live demo: https://shopping-card-eta.vercel.app/
+
 ## Features
 
 - Browse a catalog of laptop products with descriptions and prices.
